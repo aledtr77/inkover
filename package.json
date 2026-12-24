@@ -1,0 +1,43 @@
+{
+  "name": "copri-dati",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Installable app that covers personal data in PDF, Word and text documents, entirely on the device",
+  "license": "MIT",
+  "author": "Alessandro Di Terlizzi",
+  "homepage": "https://copri-dati.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aledtr77/copri-dati.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24.0.0"
+  },
+  "scripts": {
+    "start": "node scripts/build.mjs --serve",
+    "build": "node scripts/build.mjs",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:browser": "node scripts/check.mjs",
+    "verify": "npm run lint && npm test && npm run test:browser",
+    "deploy": "npm run verify && wrangler pages deploy dist --project-name=copri-dati --branch=main"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "onnxruntime-web": "1.31.1",
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.15.0",
+    "globals": "^17.9.0",
+    "playwright-core": "^1.62.0",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.164.0"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
+  }
+}
