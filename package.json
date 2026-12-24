@@ -1,14 +1,14 @@
 {
-  "name": "copri-dati",
+  "name": "inkover",
   "version": "1.0.0",
   "private": true,
   "description": "Installable app that covers personal data in PDF, Word and text documents, entirely on the device",
   "license": "MIT",
   "author": "Alessandro Di Terlizzi",
-  "homepage": "https://copri-dati.pages.dev",
+  "homepage": "https://inkover.pages.dev",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/aledtr77/copri-dati.git"
+    "url": "git+https://github.com/aledtr77/inkover.git"
   },
   "type": "module",
   "engines": {
@@ -21,7 +21,7 @@
     "test": "vitest run",
     "test:browser": "node scripts/check.mjs",
     "verify": "npm run lint && npm test && npm run test:browser",
-    "deploy": "npm run verify && wrangler pages deploy dist --project-name=copri-dati --branch=main"
+    "deploy": "npm run verify && wrangler pages deploy dist --project-name=inkover --branch=main"
   },
   "dependencies": {
     "fflate": "0.8.4",

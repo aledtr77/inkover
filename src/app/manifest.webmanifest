@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Copri dati",
-  "short_name": "Copri dati",
+  "name": "Inkover",
+  "short_name": "Inkover",
   "description": "Copre i dati personali in PDF, Word e testi, senza mandarli su internet.",
   "lang": "it",
   "start_url": "/",

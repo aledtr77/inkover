@@ -1,10 +1,10 @@
-# Copri dati
+# Inkover
 
-**An installable app that covers the personal data in PDF, Word and text
-documents. The document never leaves your computer.**
+**Correction tape, but black: an installable app that covers the personal data in
+PDF, Word and text documents. The document never leaves your computer.**
 
-[Open and install the app](https://copri-dati.pages.dev) ·
-[Report a bug](https://github.com/aledtr77/copri-dati/issues)
+[Open and install the app](https://inkover.pages.dev) ·
+[Report a bug](https://github.com/aledtr77/inkover/issues)
 
 ![An invented letter with names, addresses and codes covered, and the list of the data found beside it](docs/screenshot.png)
 
